@@ -1,123 +1,131 @@
-<table width="100%" align="center">
-  <!-- Riga 1: Tech Stack -->
+<div align="center">
+
+<!-- Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=180&section=header&text=Lorenzo%20Adacher&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" alt="Lorenzo Adacher" />
+
+<!-- Dynamic Subtitle -->
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Computer+Engineering+Student+%40+Sapienza;Autonomous+AI+Agents+%26+Tooling+Explorer;PKM+%26+Second+Brain+Architect;Quantitative+Simulations+%26+Open+Source" alt="Typing SVG" />
+</a>
+
+<br><br>
+
+<!-- Contact & Status Badges -->
+<a href="https://lorenzoadacher.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-lorenzoadacher.vercel.app-09090b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:lorenzoadacher@gmail.com">
+  <img src="https://img.shields.io/badge/Email-lorenzoadacher%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" />
+</a>
+<a href="https://github.com/LoackyBit">
+  <img src="https://img.shields.io/badge/Sapienza-Rome%2C%20Italy-7b1113?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sapienza University of Rome" />
+</a>
+
+</div>
+
+---
+
+### 👨‍💻 Profile & Focus
+
+- 🎓 **Undergraduate in Ingegneria Informatica** presso la **Sapienza Università di Roma**.
+- 🤖 **AI & Autonomous Agents:** Sperimento su architetture multi-agente, workflow autonomi reattivi e integrazione tool tramite Antigravity CLI.
+- 🧠 **Second Brain & PKM:** Progetto ecosistemi di gestione della conoscenza con Obsidian (`loackyPKM`), note accademiche e digital garden statici (`Quartz`).
+- 📈 **Quantitative Systems:** Sviluppo simulatori per valutare il rischio, curve di equity e performance statistiche di strategie di trading.
+
+---
+
+### 🛠️ Tech Stack & Ecosystem
+
+<div align="center">
+
+<table>
   <tr>
-    <td colspan="0" align="center">
-      <div>
-
-![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![MARKDOWN](https://img.shields.io/badge/Markdown-181818?style=for-the-badge&logo=markdown&logoColor=white)
-![VS Code Insiders](https://img.shields.io/badge/VS%20Code%20Insiders-181818?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0iIzIzZDE4YiI%2BPHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAxOS44OFY0LjEyYTEuNSAxLjUgMCAwIDAtLjg1LTEuNTMzem0tNS4xNDYgMTQuODYxTDEwLjgyNiAxMmw3LjE3OC01LjQ0OHYxMC44OTZ6Ii8%2BPC9zdmc%2B)
-![SUPABASE](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=lime)
-![VERCEL](https://img.shields.io/badge/Vercel-181818?style=for-the-badge&logo=vercel&logoColor=white)
-![CONDA](https://img.shields.io/badge/conda-342B029.svg?&style=for-the-badge&logo=anaconda&logoColor=white)
-![HUGGING FACE](https://img.shields.io/badge/-HuggingFace-f9da25?style=for-the-badge&logo=HuggingFace&logoColor=black)
-![COPILOT](https://img.shields.io/badge/github%20copilot-181818?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![CLAUDE](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![ARC](https://img.shields.io/badge/Arc-1638FB?style=for-the-badge&logo=Arc&logoColor=white)
-![OBSIDIAN](https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=Obsidian&logoColor=white)
-![GODOT](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=GodotEngine&logoColor=white)
-![FIGMA](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![ARDUINO](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-      <h2 align="center">👋 Hi there, I'm Loacky.</h2>
-      </div>
-      <td colspan="0" align="center">
-      
-<details open>
-  <summary>🎵 JavaScript - Hammon</summary>
-
-https://github.com/user-attachments/assets/390833e2-752d-4fc1-b052-ad07dde14344
-</details>
-
-
-
-
+    <td align="center" width="33%"><b>Languages & Core</b></td>
+    <td align="center" width="33%"><b>AI, Cloud & Data</b></td>
+    <td align="center" width="33%"><b>Tools & Environment</b></td>
   </tr>
-
-  <!-- Riga 3: Ranking -->
   <tr>
-    <td colspan="2" align="center"> <a href="https://github.com/LoackyBit">
-        <picture>
-        <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
-        width="100%" />
-      </picture>
-    </a></td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,java,bash&perline=4&theme=dark" alt="Languages" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=fastapi,supabase,postgres,docker,vercel,git&perline=3&theme=dark" alt="AI and Cloud" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=vscode,obsidian,linux,apple,figma,arduino&perline=3&theme=dark" alt="Tools and Environment" />
+    </td>
   </tr>
-
-  <!-- Riga 4: Streak e Most used languages -->
-  <tr>
-    <td style="wid: 100%;" align="center"><a href="https://github.com/LoackyBit">
-        <picture>
-        <source
-          srcset="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&mode=weekly&background=00000000)"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&mode=weekly&background=00000000)"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&mode=weekly&background=00000000)" 
-        width="100%" />
-        </picture>
-    </a></td>
-    <td style="width: 50%" align="center"><a href="https://github.com/LoackyBit">
-        <picture>
-        <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" 
-        width="100%" />
-        </picture>
-    </a></td>
-  </tr>
-
-  <!-- Riga 5: Trophies -->
-  <tr>
-    <td colspan="6" align="center"><a href="https://github.com/ryo-ma/github-profile-trophy">
-      <picture>
-        <source
-          srcset="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=onestar"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=transparent"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true" width="100%" />
-      </picture>
-    </a></td>
-  </tr>
-
-  <!-- Riga 6: Top contributed Repos e Random Quote -->
-  <tr>
-    <td style="width: 50%;" align="center"><a href="https://github.com/LoackyBit">
-        <picture>
-        <source
-          srcset="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&combine_all_yearly_contributions=true&hide_border=true"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&combine_all_yearly_contributions=true&hide_border=true" 
-        width="100%" />
-        </picture>
-    </a></td>
-    <td align="center"><a href="https://github.com/LoackyBit">
-        <picture>
-        <source
-          srcset="https://loacky-github-readme-quotes.vercel.app/api?type=vertical&theme=transparent&border=true"
-          media="(prefers-color-scheme: dark)" />
-        <source
-          srcset="https://loacky-github-readme-quotes.vercel.app/api?type=vertical&theme=light&border=true"
-          media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-readme-quotes.vercel.app/api?type=vertical&theme=transparent&border=true"
-        width="100%" />
-        </picture>
-    </a></td>
-  </tr>
-  
 </table>
+
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+| Repository | Focus & Stack | Descrizione |
+| :--- | :--- | :--- |
+| **[loackyPKM](https://github.com/LoackyBit/loackyPKM)** | `Python` `Obsidian` `Antigravity CLI` | Second Brain e PKM su base Obsidian integrato con AI per operare come un NotebookLM locale interattivo. |
+| **[Equity-Curve-Simulator](https://github.com/LoackyBit/Equity-Curve-Simulator)** | `Python` `Interactive Web` | Web application per simulare e testare scenari di trading in tempo reale con controllo su probabilità, rischio e R/R. |
+| **[Ingegneria-Informatica](https://github.com/LoackyBit/Ingegneria-Informatica)** | `TypeScript` `Quartz` `Markdown` | Knowledge base completa e strutturata degli appunti universitari per il corso di studi a Sapienza. |
+| **[learnharness](https://github.com/LoackyBit/learnharness)** | `AI Agents` `Python` | Harness per agenti autonomi mirato all'apprendimento e al testing di contesti complessi. |
+
+---
+
+### 📊 Telemetry & Activity
+
+<table width="100%" border="0">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/LoackyBit">
+        <picture>
+          <source srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&theme=transparent" media="(prefers-color-scheme: dark)" />
+          <source srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&theme=transparent" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&theme=transparent" width="100%" alt="GitHub Stats" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/LoackyBit">
+        <picture>
+          <source srcset="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" media="(prefers-color-scheme: dark)" />
+          <source srcset="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="https://loacky-github-readme-stats.vercel.app/api/top-langs/?username=LoackyBit&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="100%" alt="Top Languages" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/LoackyBit">
+        <picture>
+          <source srcset="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&background=00000000" media="(prefers-color-scheme: dark)" />
+          <source srcset="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&background=00000000" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="https://loacky-github-readme-streak-stats.vercel.app?user=LoackyBit&theme=transparent&hide_border=true&background=00000000" width="100%" alt="Streak Stats" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/LoackyBit">
+        <picture>
+          <source srcset="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true" media="(prefers-color-scheme: dark)" />
+          <source srcset="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="https://loacky-github-repository-contribution-stats.vercel.app/api?username=LoackyBit&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true" width="100%" alt="Repository Contributions" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- Personal Signature Lounge -->
+<div align="center">
+  <details>
+    <summary>🎵 <b>Loacky's Chill Lounge (JavaScript - Hammon)</b></summary>
+    <br>
+    <p>
+      https://github.com/user-attachments/assets/390833e2-752d-4fc1-b052-ad07dde14344
+    </p>
+  </details>
+</div>
