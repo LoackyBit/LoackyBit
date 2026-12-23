@@ -1,113 +1,96 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Lorenzo Adacher — Computer Engineering at Sapienza University of Rome" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://lorenzoadacher.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=00FF66&labelColor=05120a" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="mailto:lorenzoadacher@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=00FF66&labelColor=05120a" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/LoackyBit/Ingegneria-Informatica"><img src="https://img.shields.io/badge/DIGITAL_GARDEN-000000?style=for-the-badge&logo=obsidian&logoColor=00FF66&labelColor=05120a" alt="Digital Garden" /></a>
-  &nbsp;
-  <a href="https://github.com/LoackyBit"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=05120a" alt="GitHub" /></a>
-  &nbsp;
-  <a href="https://maps.google.com/?q=Rome,Italy"><img src="https://img.shields.io/badge/ROME%2C%20IT-000000?style=for-the-badge&logo=pinboard&logoColor=00FF66&labelColor=05120a" alt="Location" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./banner.svg"><img src="./banner-light.svg" alt="Loacky, Student" width="100%"></picture>
 
----
+</div>
 
-## Profile & Research Focus
+<div align="center">
 
-> **Undergraduate in Computer Engineering at Sapienza University of Rome.**  
-> Focused on the architecture of **autonomous multi-agent systems**, **personal knowledge engineering (PKM)**, and **quantitative risk modeling**. Building high-fidelity local execution harnesses, networked second brains, and stochastic decision engines.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/showpiece.svg"><img src="./cards/showpiece-light.svg" alt="Block city for LoackyBit" width="100%"></picture>
 
-<table width="100%" border="0">
-  <tr>
-    <td width="33%" valign="top">
-      <h4><code>[01] AGENTIC AI &amp; SWARMS</code></h4>
-      <p>Multi-agent orchestration, tool routing protocols, execution harnesses, and offline local LLM integration via the Antigravity SDK.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><code>[02] KNOWLEDGE ARCHITECTURE</code></h4>
-      <p>Personal knowledge management (PKM), digital garden synthesis, and networked concept mapping built on Obsidian and Quartz.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4><code>[03] QUANTITATIVE MODELING</code></h4>
-      <p>Stochastic simulation, Monte Carlo stress-testing, risk-of-ruin mechanics, and payoff distribution modeling for trading systems.</p>
-    </td>
-  </tr>
-</table>
+</div>
 
----
+<div align="center">
 
-## Selected Architectural Works
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hire.svg"><img src="./cards/hire-light.svg" alt="About LoackyBit" width="100%"></picture>
 
-<table width="100%" border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>●</code> <a href="https://github.com/LoackyBit/loackyPKM">loackyPKM</a></h3>
-      <p>Personal knowledge base built on Obsidian, integrated with local agentic AI via the Antigravity CLI to function as a private, offline Second Brain.</p>
-      <p><code>Python</code> &bull; <code>Obsidian</code> &bull; <code>Antigravity CLI</code> &bull; <code>Local LLMs</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>●</code> <a href="https://github.com/LoackyBit/Equity-Curve-Simulator">Equity-Curve-Simulator</a></h3>
-      <p>Interactive simulation and risk modeling engine for stress-testing trading strategies, risk-of-ruin probabilities, and payoff distributions in real time.</p>
-      <p><code>Python</code> &bull; <code>Statistical Modeling</code> &bull; <code>Streamlit</code> &bull; <code>Risk Analysis</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>●</code> <a href="https://github.com/LoackyBit/learnharness">learnharness</a></h3>
-      <p>Autonomous evaluation and execution harness for benchmarking agent capabilities, tool orchestration, and skill acquisition on complex tasks.</p>
-      <p><code>Python</code> &bull; <code>Autonomous Agents</code> &bull; <code>Tool Orchestration</code> &bull; <code>Evaluation</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>●</code> <a href="https://github.com/LoackyBit/Ingegneria-Informatica">Ingegneria-Informatica</a></h3>
-      <p>Open-source digital garden and structured knowledge base documenting the Computer Engineering curriculum at Sapienza University of Rome.</p>
-      <p><code>TypeScript</code> &bull; <code>Quartz</code> &bull; <code>Markdown</code> &bull; <code>Digital Garden</code></p>
-    </td>
-  </tr>
-</table>
+</div>
 
----
+<div align="center">
 
-## Technical Stack Matrix
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-stats.svg"><img src="./cards/divider-stats-light.svg" alt="GitHub stats" width="100%"></picture>
 
-<p align="center">
-  <img src="./tech-stack.svg" width="100%" alt="Technical Stack Matrix — 100% Green and Black" />
-</p>
+</div>
 
----
+<div align="center">
 
-## Telemetry & Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats.svg"><img src="./cards/stats-light.svg" alt="GitHub stats for LoackyBit" width="412"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak.svg"><img src="./cards/streak-light.svg" alt="Contribution streak for LoackyBit" width="412"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity.svg"><img src="./cards/activity-light.svg" alt="Contribution heatmap for LoackyBit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/universe.svg"><img src="./cards/universe-light.svg" alt="Contribution universe for LoackyBit" width="100%"></picture>
 
-<table width="100%" border="0">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/LoackyBit">
-        <img src="https://github-readme-stats-fast.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=false&border_color=00FF66&title_color=00FF66&text_color=FFFFFF&icon_color=00FF66&bg_color=000000" width="100%" alt="GitHub Overview" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/LoackyBit">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=LoackyBit&theme=dark&background=000000&border=00FF66&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&sideLabels=FFFFFF&dates=738A7E" width="100%" alt="GitHub Streak Stats" />
-      </a>
-    </td>
-  </tr>
-</table>
+</div>
 
----
+<div align="center">
 
-<details>
-  <summary><b><code>SYS-ARCHIVE // Hammon — JavaScript (1984)</code></b></summary>
-  <br>
-  <p>
-    https://github.com/user-attachments/assets/390833e2-752d-4fc1-b052-ad07dde14344
-  </p>
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-stack.svg"><img src="./cards/divider-stack-light.svg" alt="Stack" width="100%"></picture>
 
-<br>
+</div>
 
-<p align="center">
-  <sub><code>NODE: SAPIENZA-INF // ROME, IT &bull; RUNTIME: AGENTIC WORKFLOWS &bull; PALETTE: EMERALD [#00FF66] &amp; OBSIDIAN [#000000]</code></sub>
-</p>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages.svg"><img src="./cards/languages-light.svg" alt="Languages and tools for LoackyBit" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/skills.svg"><img src="./cards/skills-light.svg" alt="Skills with proof for LoackyBit" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-changelog.svg"><img src="./cards/divider-changelog-light.svg" alt="Changelog" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/changelog.svg"><img src="./cards/changelog-light.svg" alt="Changelog of repositories created by LoackyBit" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-recent.svg"><img src="./cards/divider-recent-light.svg" alt="Recently pushed" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/recent.svg"><img src="./cards/recent-light.svg" alt="Recently pushed repositories of LoackyBit" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-connect.svg"><img src="./cards/divider-connect-light.svg" alt="Connect" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/LoackyBit"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/connect-github.svg"><img src="./cards/connect-github-light.svg" alt="GitHub" width="270"></picture></a>
+<a href="https://www.linkedin.com/in/lorenzo-adacher-ba8b2a332/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/connect-linkedin.svg"><img src="./cards/connect-linkedin-light.svg" alt="LinkedIn" width="270"></picture></a>
+<a href="https://lorenzoadacher.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/connect-website.svg"><img src="./cards/connect-website-light.svg" alt="Website" width="270"></picture></a>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/footer.svg"><img src="./cards/footer-light.svg" alt="" width="100%"></picture>
+
+<sub><span>Patched together from public GitHub data.</span></sub>
+
+</div>
