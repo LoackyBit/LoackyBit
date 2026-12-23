@@ -43,7 +43,6 @@ Options:
   --no-animation        Static cards (no motion)
   --no-heatmap          Leave out the contribution heatmap
   --no-credit           Drop the "made with" link from the footer
-  --site <url>          Address the footer credit links to
   --config <file>       Read options from a JSON file (the same names the page uses). Flags given here win over the file.
   --require-activity    Stop without writing anything if GitHub activity can't be read (used by the daily update)
   --clean               Delete older banner*.svg and cards/*.svg that the new run no longer produces
