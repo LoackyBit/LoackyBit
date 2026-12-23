@@ -38,12 +38,12 @@ https://github.com/user-attachments/assets/390833e2-752d-4fc1-b052-ad07dde14344
     <td colspan="2" align="center"> <a href="https://github.com/LoackyBit">
         <picture>
         <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
+          srcset="https://github-stats-extended.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
           media="(prefers-color-scheme: dark)" />
         <source
-          srcset="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
+          srcset="https://github-stats-extended.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
           media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-readme-stats.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
+        <img src="https://github-stats-extended.vercel.app/api?username=LoackyBit&show_icons=true&hide_border=true&count_private=true&include_all_commits=false&number_format=long&theme=transparent"
         width="100%" />
       </picture>
     </a></td>
@@ -82,12 +82,12 @@ https://github.com/user-attachments/assets/390833e2-752d-4fc1-b052-ad07dde14344
     <td colspan="6" align="center"><a href="https://github.com/ryo-ma/github-profile-trophy">
       <picture>
         <source
-          srcset="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=onestar"
+          srcset="https://github-trophy-jagratadeb.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=onestar"
           media="(prefers-color-scheme: dark)" />
         <source
-          srcset="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=transparent"
+          srcset="https://github-trophy-jagratadeb.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true&theme=transparent"
           media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-        <img src="https://loacky-github-profile-trophy.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true" width="100%" />
+        <img src="https://github-trophy-jagratadeb.vercel.app/?username=LoackyBit&column=7&row=1&margin-w=8&no-bg=true&no-frame=true" width="100%" />
       </picture>
     </a></td>
   </tr>
