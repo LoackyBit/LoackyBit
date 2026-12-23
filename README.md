@@ -12,12 +12,6 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hire.svg"><img src="./cards/hire-light.svg" alt="About LoackyBit" width="100%"></picture>
-
-</div>
-
-<div align="center">
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-stats.svg"><img src="./cards/divider-stats-light.svg" alt="GitHub stats" width="100%"></picture>
 
 </div>
@@ -28,24 +22,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak.svg"><img src="./cards/streak-light.svg" alt="Contribution streak for LoackyBit" width="412"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity.svg"><img src="./cards/activity-light.svg" alt="Contribution heatmap for LoackyBit" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/universe.svg"><img src="./cards/universe-light.svg" alt="Contribution universe for LoackyBit" width="100%"></picture>
-
-</div>
-
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-stack.svg"><img src="./cards/divider-stack-light.svg" alt="Stack" width="100%"></picture>
-
-</div>
-
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages.svg"><img src="./cards/languages-light.svg" alt="Languages and tools for LoackyBit" width="100%"></picture>
-
-</div>
-
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/skills.svg"><img src="./cards/skills-light.svg" alt="Skills with proof for LoackyBit" width="100%"></picture>
 
 </div>
 
@@ -70,6 +46,18 @@
 <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/recent.svg"><img src="./cards/recent-light.svg" alt="Recently pushed repositories of LoackyBit" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/divider-stack.svg"><img src="./cards/divider-stack-light.svg" alt="Stack" width="100%"></picture>
+
+</div>
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages.svg"><img src="./cards/languages-light.svg" alt="Languages and tools for LoackyBit" width="100%"></picture>
 
 </div>
 
